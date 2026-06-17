@@ -1,0 +1,44 @@
+/* 🔹 Common input styles (text + date) */
+.expense-form input[type="text"],
+.expense-form input[type="date"] {
+  width: 92%;
+  background-color: #fff;
+  color: #000;
+  border-radius: 5px;
+  padding: 2.3px;
+  height: 2.8rem;
+  border: none;
+
+  /* Fix mobile browser styling */
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+/* 🔹 Date placeholder fix (when it behaves like text) */
+.expense-form input[type="text"]::placeholder {
+  color: #888;
+}
+
+/* 🔹 Select dropdown */
+.selectoption {
+  width: 98%;
+  padding: 8px;
+  font-size: 15px;
+  border-radius: 5px;
+  height: 2.8rem;
+  border: none;
+  background-color: #fff;
+
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+/* 🔹 Mobile responsive */
+@media (max-width: 800px) {
+  .expense-form input[type="text"],
+  .expense-form input[type="date"],
+  .selectoption {
+    width: 95%;   /* better than 95% for mobile */
+    font-size: 14px;
+  }
+}
